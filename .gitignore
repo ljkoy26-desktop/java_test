@@ -1,0 +1,15 @@
+# Eclipse Workspace Metadata
+.metadata/
+
+# Build Output
+bin/
+**/bin/
+
+# Temporary Files
+filelist.txt
+*.log
+*.snap
+
+# OS Files
+Thumbs.db
+.DS_Store
